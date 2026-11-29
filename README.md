@@ -8,25 +8,33 @@ I turn operational work into clearer processes, automate repeatable steps, and p
 
 ### Process digitisation
 
-I take spreadsheet and VBA-style workflows and rebuild them as structured web flows. The result is a repeatable path from intake to completion, with fewer manual hand-offs and a clearer record of what happened. This work uses Power Platform where it fits the process.
+I take spreadsheet and VBA-style work and turn it into more reliable automated workflows. That usually means a repeatable path from intake to completion, with checks along the way, fewer manual hand-offs, and a clearer record of what happened.
 
-### Data preparation and dashboards
+### Power Platform
 
-I prepare tabular data, define quality checks, and build dashboards around the measures operations and management need. Work in this area uses Python (NumPy, Pandas) and Power BI.
+Where it fits the process, I use Power Platform for this work: Power Automate for scheduled or triggered steps, and Power BI with DAX for the measures operations and management need.
+
+### Data preparation and Python
+
+I use Python (NumPy, Pandas) to prepare tabular data and working documents: cleaning tables, joining sources, shaping extracts, and defining quality checks before the numbers go into a dashboard or a report.
+
+### Microsoft Copilot
+
+I use Microsoft Copilot for personal productivity and delivery planning: drafting, summarising, and organising the next steps on a piece of work.
 
 ### Managed AI-assisted delivery
 
-I use AI in a managed way during concept and delivery planning: scoping a problem, structuring a solution, and shaping a delivery plan. This is planning support, not a production knowledge-base product.
+I use AI in a managed way at concept, planning, and evaluation level: scoping a problem, structuring a solution, shaping a delivery plan, and reviewing whether an approach is fit for purpose. This is planning support, not a production knowledge-base or a production AI-agent product.
 
 ## Tools
 
 - Python (NumPy, Pandas)
-- Power BI
-- Power Platform
+- Power Platform (Power Automate, Power BI / DAX)
+- Microsoft Copilot
 
 ## Public work
 
-- [data-quality-framework](https://github.com/chitwui-lam/data-quality-framework) — MSc Data Science and Artificial Intelligence capstone on a data-quality framework.
+- [data-quality-framework](https://github.com/chitwui-lam/data-quality-framework) — Public data-quality framework: tabular checks, evaluation on sample datasets, and a dashboard.
 - [data-quality-demo](https://github.com/chitwui-lam/data-quality-demo) — Synthetic data-quality checklist demo: rules, CSV profiling, and CI-friendly exit codes.
 - [synthetic-backtest-demo](https://github.com/chitwui-lam/synthetic-backtest-demo) — Teaching shell for a backtest on fully synthetic daily market data.
 - [hk-grocery-price-watch](https://github.com/chitwui-lam/hk-grocery-price-watch) — Offline grocery price comparison demo using sample data and fictional stores and SKUs only.
