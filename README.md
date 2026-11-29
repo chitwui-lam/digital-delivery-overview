@@ -2,7 +2,7 @@
 
 Process optimisation, automation, dashboards, and managed AI-assisted delivery.
 
-I turn operational work into clearer processes, automate repeatable steps, and present results in dashboards that people can act on.
+I start by observing and working through users' processes first-hand, then improve and automate the work with tools the organisation already provides, and keep refining the result. I present the outcomes in dashboards that people can act on.
 
 ## Capabilities
 
